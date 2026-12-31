@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:35:43.533Z",
+  "generatedAt": "2026-12-31T14:27:34.740Z",
   "windowDays": 30,
   "count": 114,
   "sources": [
@@ -64,6 +64,184 @@
     }
   },
   "items": [
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "date": "2026-12-31T11:54:01.000Z",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that…",
+      "pillar": "dev",
+      "pillarLabel": {
+        "fr": "Dev & Automatisation",
+        "en": "Dev & Automation",
+        "es": "Desarrollo y Automatización"
+      },
+      "tags": [
+        "Git",
+        "CI/CD"
+      ],
+      "projects": [],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "date": "2026-12-31T08:51:31.000Z",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Re…",
+      "pillar": "dev",
+      "pillarLabel": {
+        "fr": "Dev & Automatisation",
+        "en": "Dev & Automation",
+        "es": "Desarrollo y Automatización"
+      },
+      "tags": [
+        "IA/LLM",
+        "Exploit"
+      ],
+      "projects": [
+        "massy-innove"
+      ],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "date": "2026-12-31T08:48:35.000Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog,…",
+      "pillar": "infra",
+      "pillarLabel": {
+        "fr": "Infrastructure & Cloud",
+        "en": "Infrastructure & Cloud",
+        "es": "Infraestructura y Cloud"
+      },
+      "tags": [
+        "VMware",
+        "Exploit",
+        "CVE"
+      ],
+      "projects": [],
+      "severity": "high",
+      "image": "assets/veille/top-6.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "date": "2026-12-31T08:34:19.000Z",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exc…",
+      "pillar": "sysadmin",
+      "pillarLabel": {
+        "fr": "Administration systèmes",
+        "en": "Systems administration",
+        "es": "Administración de sistemas"
+      },
+      "tags": [
+        "Microsoft 365",
+        "Réseau"
+      ],
+      "projects": [],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "BleepingComputer",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "2026-12-31T08:15:23.000Z",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "pillar": "sysadmin",
+      "pillarLabel": {
+        "fr": "Administration systèmes",
+        "en": "Systems administration",
+        "es": "Administración de sistemas"
+      },
+      "tags": [
+        "Debian/Linux",
+        "CVE"
+      ],
+      "projects": [
+        "homelab"
+      ],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "date": "2026-12-31T02:17:50.000Z",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after Decem…",
+      "pillar": "sysadmin",
+      "pillarLabel": {
+        "fr": "Administration systèmes",
+        "en": "Systems administration",
+        "es": "Administración de sistemas"
+      },
+      "tags": [
+        "Microsoft 365",
+        "IA/LLM"
+      ],
+      "projects": [
+        "massy-innove"
+      ],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "date": "2026-12-31T01:18:44.000Z",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No…",
+      "pillar": null,
+      "pillarLabel": null,
+      "tags": [],
+      "projects": [],
+      "severity": "info",
+      "image": null
+    },
+    {
+      "source": "The Hacker News",
+      "sourceType": "press",
+      "kind": "article",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31T01:14:13.000Z",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to b…",
+      "pillar": "dev",
+      "pillarLabel": {
+        "fr": "Dev & Automatisation",
+        "en": "Dev & Automation",
+        "es": "Desarrollo y Automatización"
+      },
+      "tags": [
+        "API",
+        "IA/LLM"
+      ],
+      "projects": [
+        "massy-innove"
+      ],
+      "severity": "info",
+      "image": null
+    },
     {
       "source": "BleepingComputer",
       "sourceType": "press",
@@ -733,21 +911,6 @@
       "image": null
     },
     {
-      "source": "BleepingComputer",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "date": "2026-12-29T10:56:50.000Z",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "pillar": null,
-      "pillarLabel": null,
-      "tags": [],
-      "projects": [],
-      "severity": "info",
-      "image": null
-    },
-    {
       "source": "The Hacker News",
       "sourceType": "press",
       "kind": "article",
@@ -856,7 +1019,7 @@
       ],
       "projects": [],
       "severity": "high",
-      "image": "assets/veille/top-6.jpg"
+      "image": "assets/veille/top-7.jpg"
     },
     {
       "source": "The Hacker News",
@@ -1484,133 +1647,6 @@
         "massy-innove"
       ],
       "severity": "high",
-      "image": "assets/veille/top-7.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "date": "2026-12-24T14:09:37.000Z",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guar…",
-      "pillar": null,
-      "pillarLabel": null,
-      "tags": [],
-      "projects": [],
-      "severity": "info",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "date": "2026-12-24T14:06:20.000Z",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For se…",
-      "pillar": "dev",
-      "pillarLabel": {
-        "fr": "Dev & Automatisation",
-        "en": "Dev & Automation",
-        "es": "Desarrollo y Automatización"
-      },
-      "tags": [
-        "IA/LLM"
-      ],
-      "projects": [
-        "massy-innove"
-      ],
-      "severity": "info",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "date": "2026-12-24T09:24:19.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign invo…",
-      "pillar": "dev",
-      "pillarLabel": {
-        "fr": "Dev & Automatisation",
-        "en": "Dev & Automation",
-        "es": "Desarrollo y Automatización"
-      },
-      "tags": [
-        "IA/LLM"
-      ],
-      "projects": [
-        "massy-innove"
-      ],
-      "severity": "info",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "date": "2026-12-24T09:24:16.000Z",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score…",
-      "pillar": "security",
-      "pillarLabel": {
-        "fr": "Sécurité défensive",
-        "en": "Defensive security",
-        "es": "Seguridad defensiva"
-      },
-      "tags": [
-        "Exploit",
-        "CVE"
-      ],
-      "projects": [],
-      "severity": "high",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "date": "2026-12-24T06:32:03.000Z",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with…",
-      "pillar": "sysadmin",
-      "pillarLabel": {
-        "fr": "Administration systèmes",
-        "en": "Systems administration",
-        "es": "Administración de sistemas"
-      },
-      "tags": [
-        "Windows Server",
-        "Exploit"
-      ],
-      "projects": [],
-      "severity": "info",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "date": "2026-12-24T05:48:28.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of a…",
-      "pillar": "security",
-      "pillarLabel": {
-        "fr": "Sécurité défensive",
-        "en": "Defensive security",
-        "es": "Seguridad defensiva"
-      },
-      "tags": [
-        "Exploit",
-        "CVE"
-      ],
-      "projects": [],
-      "severity": "high",
       "image": "assets/veille/top-8.jpg"
     },
     {
@@ -1620,7 +1656,7 @@
       "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "date": "2026-12-24T00:00:00.000Z",
-      "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les id…",
+      "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citée…",
       "pillar": "security",
       "pillarLabel": {
         "fr": "Sécurité défensive",
@@ -1628,6 +1664,7 @@
         "es": "Seguridad defensiva"
       },
       "tags": [
+        "Exploit",
         "CVE"
       ],
       "projects": [],
@@ -1656,31 +1693,6 @@
         "homelab"
       ],
       "severity": "medium",
-      "image": null
-    },
-    {
-      "source": "The Hacker News",
-      "sourceType": "press",
-      "kind": "article",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "date": "2026-12-23T19:36:16.000Z",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS S…",
-      "pillar": "dev",
-      "pillarLabel": {
-        "fr": "Dev & Automatisation",
-        "en": "Dev & Automation",
-        "es": "Desarrollo y Automatización"
-      },
-      "tags": [
-        "IA/LLM",
-        "Exploit",
-        "CVE"
-      ],
-      "projects": [
-        "massy-innove"
-      ],
-      "severity": "info",
       "image": null
     },
     {
